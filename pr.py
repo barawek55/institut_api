@@ -13,7 +13,7 @@ def about():
         "group":"Т-333901-ИСТ",
         "course":"3",
         "Vuz":"НТИ (филиал) УрФУ",
-        "GTH":""
+        "GTH":"https://github.com/barawek55"
     }
 
 
